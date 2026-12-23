@@ -1,0 +1,38 @@
+# Python byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Environment variables and secrets
+.env
+.env.local
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS / temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.log
